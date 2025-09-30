@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Harikalyan18/task-manager/static/css/main.c2e71a8c.css",
+    "main.js": "/Harikalyan18/task-manager/static/js/main.579cfc20.js",
+    "index.html": "/Harikalyan18/task-manager/index.html",
+    "main.c2e71a8c.css.map": "/Harikalyan18/task-manager/static/css/main.c2e71a8c.css.map",
+    "main.579cfc20.js.map": "/Harikalyan18/task-manager/static/js/main.579cfc20.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c2e71a8c.css",
+    "static/js/main.579cfc20.js"
+  ]
+}
